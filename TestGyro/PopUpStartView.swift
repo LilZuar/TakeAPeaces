@@ -31,6 +31,6 @@ struct PopUpStartView: View {
 }
 
 #Preview {
-    PopUpStartView(countdown: .constant(5))
+    PopUpStartView(countdown: .constant(2))
 }
 

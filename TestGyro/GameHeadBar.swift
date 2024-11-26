@@ -63,5 +63,5 @@ struct GameHeadBar: View {
 }
 
 #Preview {
-    GameHeadBar(score: .constant(1), durationGame: .constant(20))
+    GameHeadBar(score: .constant(19), durationGame: .constant(0))
 }

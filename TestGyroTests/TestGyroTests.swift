@@ -6,7 +6,7 @@
 //
 
 import XCTest
-@testable import TestGyro
+@testable import PeePeace
 
 final class TestGyroTests: XCTestCase {
 
